@@ -82,3 +82,8 @@ yarn-error.log
 config.txt
 *.keystore
 *.jks
+
+# Python
+backend/.env
+backend/**/__pycache__/
+*.pyc
