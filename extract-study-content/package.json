@@ -1,0 +1,11 @@
+{
+  "name": "cognifyai-document-extractor",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/main.js",
+  "dependencies": {
+    "mammoth": "^1.10.0",
+    "node-appwrite": "^17.0.0",
+    "pdf-parse": "^1.1.1"
+  }
+}

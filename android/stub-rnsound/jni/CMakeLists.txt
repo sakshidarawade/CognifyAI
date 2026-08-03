@@ -1,0 +1,3 @@
+cmake_minimum_required(VERSION 3.13)
+project(react_codegen_RNSoundSpec)
+add_library(react_codegen_RNSoundSpec INTERFACE)

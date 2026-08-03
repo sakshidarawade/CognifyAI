@@ -1,0 +1,43 @@
+
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 512 512"
+    fill="none"
+>
+    <g
+        stroke="#6366F1"
+        stroke-width="16"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    >
+        <!-- Headset -->
+        <path d="M80 128C80 75 123 32 176 32H336C389 32 432 75 432 128V288C432 341 389 384 336 384H308L272 464C267 476 245 476 240 464L204 384H176C123 384 80 341 80 288V128Z"/>
+
+        <!-- Left Ear -->
+        <path d="M48 96C26 96 8 114 8 136V248C8 270 26 288 48 288"/>
+        <path d="M80 192H48"/>
+
+        <!-- Right Ear -->
+        <path d="M464 96C486 96 504 114 504 136V248C504 270 486 288 464 288"/>
+        <path d="M432 192H464"/>
+
+        <!-- Face Frame -->
+        <rect
+            x="112"
+            y="112"
+            width="288"
+            height="256"
+            rx="40"
+        />
+
+        <!-- Eyes -->
+        <circle cx="192" cy="224" r="16"/>
+        <circle cx="320" cy="224" r="16"/>
+
+        <!-- Mouth -->
+        <path d="M224 288C244 268 268 268 288 288"/>
+        <path d="M208 272H304"/>
+        <path d="M224 288C240 304 272 304 288 288"/>
+    </g>
+</svg>
